@@ -46,7 +46,7 @@ services:
       RADIUS_SECRET_FILE: /run/secrets/radius_secret
       TIMEOUT: "5"
       COOLDOWN: "9"
-      REFRESH_INTERVAL: $((COOLDOWN + 1)) 
+      REFRESH_INTERVAL: "10"
     healthcheck:
       test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1', timeout=5)"]
       interval: 30s
