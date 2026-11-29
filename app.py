@@ -12,6 +12,9 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  {% if refresh_interval > 0 %}
+  <meta http-equiv="refresh" content="{{ refresh_interval }}">
+  {% endif %}
   <title>RADIUS EAP-TLS Health Check</title>
   <style>
     * {
@@ -36,10 +39,24 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       flex-direction: column;
       flex: 1;
     }
+    .header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
     h1 {
       font-size: clamp(1.25rem, 2.5vw, 1.75rem);
-      margin-top: 0;
-      margin-bottom: 1rem;
+      margin: 0;
+    }
+    .refresh-indicator {
+      font-size: clamp(0.8rem, 1.2vw, 0.9rem);
+      color: #666;
+      background: #f0f2f5;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
     }
     h3 {
       font-size: clamp(1rem, 2vw, 1.2rem);
@@ -113,7 +130,12 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 </head>
 <body>
   <div class="card">
-    <h1>{{ service_name }}</h1>
+    <div class="header-row">
+      <h1>{{ service_name }}</h1>
+      {% if refresh_interval > 0 %}
+      <span class="refresh-indicator">Auto-refreshing in <strong id="countdown">{{ refresh_interval }}</strong>s</span>
+      {% endif %}
+    </div>
     <div class="badge">
       <div class="badge-primary">
         <span class="status-light"></span>
@@ -131,6 +153,19 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     <h3>Last Synthetic Transaction Output:</h3>
     <pre>{{ output_text }}</pre>
   </div>
+
+  {% if refresh_interval > 0 %}
+  <script>
+    let secondsLeft = {{ refresh_interval }};
+    const countdownEl = document.getElementById("countdown");
+    setInterval(() => {
+      if (secondsLeft > 0) {
+        secondsLeft--;
+        countdownEl.textContent = secondsLeft;
+      }
+    }, 1000);
+  </script>
+  {% endif %}
 </body>
 </html>
 """
@@ -141,6 +176,7 @@ def health_check():
     check_time = datetime.now(tz).strftime("%Y-%m-%d %H:%M:%S %Z")
     
     script_path = os.getenv("SCRIPT_PATH", "/usr/local/bin/check_radius.sh")
+    refresh_interval = int(os.getenv("REFRESH_INTERVAL", "30"))
     service_name = "Radius EAP-TLS Authentication Service "
     status_label = "Synthetic Authentication Transaction status - "
 
@@ -204,6 +240,7 @@ def health_check():
         bg_color=bg_color,
         light_color=light_color,
         output_text=output_text,
+        refresh_interval=refresh_interval,
     )
 
     return html, status_code
