@@ -98,8 +98,9 @@ Update the `environment` and `ports` sections in `docker-compose.yml` to match y
 | `RADIUS_IP` | `192.168.0.1` | Target RADIUS server IP address (or hostnames, requires working DNS, compose added dns servers) |
 | `RADIUS_PORT` | `1812` | Target RADIUS authentication port (UDP) |
 | `RADIUS_SECRET_FILE` | `/run/secrets/radius_secret` | Path to the mounted RADIUS shared secret |
-| `TIMEOUT` | `6` | Maximum timeout (in seconds) for `eapol_test` |
-| `COOLDOWN` | `15` | Minimum interval (in seconds) between live RADIUS checks |
+| `TIMEOUT` | `5` | Maximum timeout (in seconds) for `eapol_test` |
+| `COOLDOWN` | `9` | Minimum interval (in seconds) between live RADIUS checks |
+| `REFRESH_INTERVAL` | `10` | Autorefresh Web UI interval (1 seconds longer then cooldown) |
 
 ### 5. Build and Start
 ```bash
