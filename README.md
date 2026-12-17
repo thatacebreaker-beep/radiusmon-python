@@ -69,8 +69,8 @@ printf '%s' 'your-radius-shared-secret' > certs/radius_secret.txt
 # Lock down sensitive files
 chmod 644 certs/*
 
-- `Recently updated` — chmod 644 on all files in /certs --> removed:`chmod 600 certs/client.key certs/radius_secret.txt`
-  chmod 600 certs/client.key certs/radius_secret.txt - not accasible as docker-deamon does not run as root.
+- `Recently updated` — chmod 644 on all files in /certs
+- `Recently Removed`— chmod 600 certs/client.key certs/radius_secret.txt` (no access, docker-deamon does not run as root).
 ```
 
 > **Note:** Ensure `certs/` is listed in your `.gitignore` so private keys and secrets are never committed to version control.
