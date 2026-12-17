@@ -9,8 +9,8 @@ A lightweight, containerized synthetic monitoring dashboard and HTTP health-chec
 
   Fixed docker-deamon access to mapped local config files: `certs/client.key` & `certs/radius_secret.txt`
 ```text
-//Docker-deamon has no access to root only files
-changed: 0600 - (RW:root) to: 0644 - (RW:root, R:group, R:other)
+ docker-deamon has no access to root only files:
+  - changed chmod: 0600 - (RW:root) to chmod: 0644 - (RW:root, R:group, R:other)
 ```
   - Removed - `chmod 600 certs/client.key certs/radius_secret.txt`
   - Updated - `chmod 644 certs/ca_chain.pem certs/client.pem` to: `chmod 644 certs/*`
