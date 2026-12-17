@@ -3,6 +3,12 @@
 A lightweight, containerized synthetic monitoring dashboard and HTTP health-check endpoint for **RADIUS EAP-TLS** authentication. It uses `eapol_test` to perform real certificate-based 802.1X authentication transactions against a RADIUS server, caches results to prevent flooding, and exposes both a web UI and standard HTTP status codes (`200`, `503`, `500`) for uptime monitoring tools (e.g., Uptime Kuma, Prometheus Blackbox Exporter, PRTG, Loadbalancers, or Zabbix etc).
 
 ---
+## Updates
+
+- **Lock down sensitive files instruction:**
+- (Local radius_secret and client.pem Root only permissions (600) are not accessable by the docker-deamon)
+  - `Removed` — (`chmod 600 certs/client.key certs/radius_secret.txt`)
+  - `Updated` — (`chmod 644 certs/ca_chain.pem certs/client.pem`) —> (`chmod 644 /certs/*`)
 
 ## Features
 
