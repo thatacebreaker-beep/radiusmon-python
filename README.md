@@ -67,8 +67,7 @@ cp /path/to/client.key certs/client.key
 printf '%s' 'your-radius-shared-secret' > certs/radius_secret.txt
 
 # Lock down sensitive files
-chmod 644 certs/ca_chain.pem certs/client.pem
-chmod 600 certs/client.key certs/radius_secret.txt
+chmod 644 certs/*
 ```
 
 > **Note:** Ensure `certs/` is listed in your `.gitignore` so private keys and secrets are never committed to version control.
