@@ -5,7 +5,7 @@ A lightweight, containerized synthetic monitoring dashboard and HTTP health-chec
 ---
 ## Updates
 
-- **Lock down sensitive files instruction:**
+- **Updated the "Lock down sensitive files instruction"below:**
 
   Updated local radius_secret and client.pem Root only permissions (600) to root, group, others permissions (644)
   - `Removed` — (`chmod 600 certs/client.key certs/radius_secret.txt`)
