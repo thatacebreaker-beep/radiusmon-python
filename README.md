@@ -69,8 +69,9 @@ printf '%s' 'your-radius-shared-secret' > certs/radius_secret.txt
 # Lock down sensitive files
 chmod 644 certs/*
 
-**Lock down sensitive files instruction updated:**
-Local radius_secret and client.pem Root only permissions (600) are not accessable by the docker-deamon.
+*Lock down sensitive files instruction updated*
+
+(Local radius_secret and client.pem Root only permissions (600) are not accessable by the docker-deamon)
 - `Recently Added   — chmod 644 /certs/*`
 - `Recently Removed — chmod 644 certs/ca_chain.pem certs/client.pem`
 - `Recently Removed — chmod 600 certs/client.key certs/radius_secret.txt`
