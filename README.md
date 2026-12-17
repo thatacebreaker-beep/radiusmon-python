@@ -9,10 +9,8 @@ A lightweight, containerized synthetic monitoring dashboard and HTTP health-chec
 
   Fixed permissions `docker-deamon access to mapped local config files:`certs/client.key` & `certs/radius_secret.txt`
 ```text
-//From:
- (RW:root) permission (600)
-//To:
- (RW:root, R:group, R:other) Permission (644)
+From:  (RW:root) permission (600)
+To:    (RW:root, R:group, R:other) Permission (644)
 // Docker-deamon has no access to root only files
 ```
   - Removed - `chmod 600 certs/client.key certs/radius_secret.txt`
