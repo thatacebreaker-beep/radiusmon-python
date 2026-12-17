@@ -66,15 +66,14 @@ cp /path/to/client.pem certs/client.pem
 cp /path/to/client.key certs/client.key
 printf '%s' 'your-radius-shared-secret' > certs/radius_secret.txt
 
-# Lock down sensitive files `(Updated)`
+# Lock down sensitive files (Updated !)
 chmod 644 certs/*
 
-
-Issue fixed: (Root only permissions (600) are not accessable by the docker-deamon).
-
-- `Recently Updated` — chmod 644 /certs/*
-- `Recently Removed` — chmod 644 certs/ca_chain.pem certs/client.pem 
-- `Recently Removed` — chmod 600 certs/client.key certs/radius_secret.txt
+**Issues fixed:**
+Local radius_secret and client.pem Root only permissions (600) are not accessable by the docker-deamon.
+- `Recently Updated — chmod 644 /certs/*`
+- `Recently Removed — chmod 644 certs/ca_chain.pem certs/client.pem`
+- `Recently Removed — chmod 600 certs/client.key certs/radius_secret.txt`
 
 ```
 
