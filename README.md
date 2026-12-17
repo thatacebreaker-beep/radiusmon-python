@@ -70,7 +70,7 @@ printf '%s' 'your-radius-shared-secret' > certs/radius_secret.txt
 chmod 644 certs/*
 
 - `Recently updated` — chmod 644 on all files in /certs --> removed:`chmod 600 certs/client.key certs/radius_secret.txt`
-^fix local radius_secret and client.key config files right, as they where inaccesable by the docker deamon^.
+- `fix docker-deamon config files access permissions` - for radius_secret and client.key^.
 ```
 
 > **Note:** Ensure `certs/` is listed in your `.gitignore` so private keys and secrets are never committed to version control.
