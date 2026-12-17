@@ -5,8 +5,7 @@ A lightweight, containerized synthetic monitoring dashboard and HTTP health-chec
 ---
 ## Updates
 
-- **Updated: README.md -> `Lock down sensitive files instruction` -> `radius_secret & client.pem chmod command`**
-
+**Updated: README.md -> `Lock down sensitive files instruction` -> `radius_secret & client.pem chmod command`**
   - Fixed: `docker-deamon access to the mapped local config files:`certs/client.key ` & `certs/radius_secret.txt
   - Changed: `(RW:root) permissions (600)` to: `(RW:root, R:group, R:other) Permissions (644)`
     
