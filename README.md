@@ -7,7 +7,7 @@ A lightweight, containerized synthetic monitoring dashboard and HTTP health-chec
 
 - **Updated the "Lock down sensitive files instruction" section in README.md**
 
-  Updated the chmod command for local radius_secret and client.pem from: Root only permissions (600) to: root, group, others permissions (644)
+  Updated - chmod permissons cmd for `local radius_secret & client.pem files` from: `Root permissions (600)` to: `root, group, other Permissions (644)`
   - `Removed` — (`chmod 600 certs/client.key certs/radius_secret.txt`)
   - `Updated` — (`chmod 644 certs/ca_chain.pem certs/client.pem`) —> (`chmod 644 /certs/*`)
 
