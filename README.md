@@ -6,7 +6,7 @@ A lightweight, containerized synthetic monitoring dashboard and HTTP health-chec
 ## Updates
 
 - **Lock down sensitive files instruction:**
-  (Local radius_secret and client.pem files with Root only permissions (600) are not accessable by the docker-deamon)
+  Fixed host radius_secret and client.pem Root only permissions (600), as they are not accessable by the docker-deamon
   - `Removed` — (`chmod 600 certs/client.key certs/radius_secret.txt`)
   - `Updated` — (`chmod 644 certs/ca_chain.pem certs/client.pem`) —> (`chmod 644 /certs/*`)
 
