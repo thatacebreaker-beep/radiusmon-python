@@ -73,7 +73,7 @@ chmod 644 certs/*
 
 (Local radius_secret and client.pem Root only permissions (600) are not accessable by the docker-deamon)
 
-- `Removed — chmod 600 certs/client.key certs/radius_secret.txt`
+-  Removed — `chmod 600 certs/client.key certs/radius_secret.txt`
 -  Updated — `chmod 644 certs/ca_chain.pem certs/client.pem` to -> `chmod 644 /certs/*`
 ```
 
