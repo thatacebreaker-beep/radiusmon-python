@@ -7,9 +7,8 @@ A lightweight, containerized synthetic monitoring dashboard and HTTP health-chec
 
 **Updated: `README.md` -> `Quick Start` -> Lock down sensitive files instruction**
 
-  Fixed: `docker-deamon access to the mapped local config files:`certs/client.key` & `certs/radius_secret.txt`
+  Fixed permissions: `docker-deamon access to the mapped local config files:`certs/client.key` & `certs/radius_secret.txt`
 ```text
-Changed
 From: (RW:root) permissions (600)
 To:   (RW:root, R:group, R:other) Permissions (644)
 ```
