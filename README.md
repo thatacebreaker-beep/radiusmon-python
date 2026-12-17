@@ -72,6 +72,7 @@ chmod 644 certs/*
 *Lock down sensitive files instruction updated*
 
 (Local radius_secret and client.pem Root only permissions (600) are not accessable by the docker-deamon)
+
 - `Added   — chmod 644 /certs/*`
 - `Removed — chmod 644 certs/ca_chain.pem certs/client.pem`
 - `Removed — chmod 600 certs/client.key certs/radius_secret.txt`
