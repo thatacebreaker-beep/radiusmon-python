@@ -9,7 +9,7 @@ A lightweight, containerized synthetic monitoring dashboard and HTTP health-chec
 
   Updated - Local radius_secret & client.pem file permissions: `Root only permissions (600)` to: `root, group, other Permissions (644)`, fixed: `docker-deamon local config file access`
   - Removed - `chmod 600 certs/client.key certs/radius_secret.txt`
-  - Updated - `chmod 644 certs/ca_chain.pem certs/client.pem` to: `chmod 644 /certs/*`
+  - Updated - `chmod 644 certs/ca_chain.pem certs/client.pem` to: `chmod 644 certs/*`
 
 ## Features
 
