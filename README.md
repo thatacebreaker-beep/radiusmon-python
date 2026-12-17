@@ -66,7 +66,7 @@ cp /path/to/client.pem certs/client.pem
 cp /path/to/client.key certs/client.key
 printf '%s' 'your-radius-shared-secret' > certs/radius_secret.txt
 
-# Lock down sensitive files
+# Lock down sensitive files `(Updated)`
 chmod 644 certs/*
 
 
