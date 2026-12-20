@@ -27,8 +27,12 @@ APP_TZ = "Europe/Amsterdam"
 - Configure Environment Variables - Variable | Default | Description
   - Updated info - `APP_TZ` | `Europe/Amsterdam` | App HTML Timezone (TZ Indentifier)
 - Prepare Certificates and Secrets - Lock down sensitive files instruction
-
-Updated chmod Permission 0600 - (RW:root) changed to 0644 - (RW:root, R:group, R:other) on mounted secrets (neede for docker-deamon access)
+```ini
+# Read access on files: certs/client.pem & certs/radius_secret.txt is required
+# docker-deamon does not run as root, and has no access to Root only accessible files 
+# 0600:(RW:root)
+# 0644:(RW:root,R:group,R:other) 
+```
   - Removed info - `chmod 600 certs/client.key certs/radius_secret.txt`
   - Updated info - `chmod 644 certs/ca_chain.pem certs/client.pem` to: `chmod 644 certs/*`
 
