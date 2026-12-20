@@ -7,12 +7,8 @@ A lightweight, containerized synthetic monitoring dashboard and HTTP health-chec
 
 **Updated README.md, app.py, docker-compose.yml -> Configure Environment Variables**
 
----
-
  - App HTML Timezone varable added -  `APP_TZ (App HTML Timezone)` -> APP_TZ = "Europe/Amsterdam"
-
 ---
-
 **Updated: README.md -> `Quick Start` -> Prepare Certificates and Secrets**
 
   Fixed docker-deamon access to mapped local config files: `certs/client.key` & `certs/radius_secret.txt` in Lock down sensitive files instruction
