@@ -28,9 +28,9 @@ APP_TZ = "Europe/Amsterdam"
   - info:`APP_TZ` | `Europe/Amsterdam` | App HTML Timezone (TZ Indentifier)
 
 - Updated Prepare Certificates and Secrets - Lock down sensitive files instruction  | mounted secret file permissions
-  - Read access on files: certs/client.pem & certs/radius_secret.txt is required. `fixed docker-deamon inaccessible mounted secrets.`
-  - Updated chmod command in quickstart guide.
-
+  - Updated mounted secret file permissions - chmod command | 644 (RW:root, R:group, R:other)
+  - Read access on files - certs/client.pem & certs/radius_secret.txt is required. `fixed docker-deamon inaccessible mounted secrets.`
+  - 
 Updated files:
    - README.md
 ---
