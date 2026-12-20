@@ -26,7 +26,7 @@ APP_TZ = "Europe/Amsterdam"
 ### 2. **Updated Quick Start**
 - Configure Environment Variables - Variable | Default | Description
   - Updated info - `APP_TZ` | `Europe/Amsterdam` | App HTML Timezone (TZ Indentifier)
-- Prepare Certificates and Secrets - Lock down sensitive files instruction
+- BUGFIX Prepare Certificates and Secrets - Lock down sensitive files instruction mounted secret security
 ```ini
 # Read access on files: certs/client.pem & certs/radius_secret.txt is required
 # docker-deamon does not run as root, and has no access to Root only accessible files 
