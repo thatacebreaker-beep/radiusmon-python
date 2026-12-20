@@ -13,17 +13,14 @@ Files:
   - app.py
   - docker-compose.yml
      
-Updated code
-
-  - app.py
+Updated code:
+  - app.py line (175):
 ```ini
-app.py line (175): 
 #tz = ZoneInfo("Europe/Amsterdam") 
 tz = ZoneInfo(os.getenv("APP_TZ", "Europe/Amsterdam"))
 ```
-  - docker-compose.yml
+  - docker-compose.yml line (43):
 ```ini
-docker-compose.yml line (43):
 APP_TZ = "Europe/Amsterdam"
 ```
 ---
