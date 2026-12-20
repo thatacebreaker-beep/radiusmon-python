@@ -172,7 +172,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
 @app.route("/", methods=["GET"])
 def health_check():
-    tz = ZoneInfo("Europe/Amsterdam")
+    tz = ZoneInfo(os.getenv("APP_TZ", "Europe/Amsterdam"))
     check_time = datetime.now(tz).strftime("%Y-%m-%d %H:%M:%S %Z")
     
     script_path = os.getenv("SCRIPT_PATH", "/usr/local/bin/check_radius.sh")
