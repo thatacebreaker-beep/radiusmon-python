@@ -5,15 +5,17 @@ A lightweight, containerized synthetic monitoring dashboard and HTTP health-chec
 ---
 ## Updates
 
-**Updated README.md, app.py, docker-compose.yml -> Configure Environment Variables**
+**Updated**
+-App HTML Timezone varable added -  `APP_TZ (App HTML Timezone)` -> APP_TZ = "Europe/Amsterdam"
 
-  - App HTML Timezone varable added -  `APP_TZ (App HTML Timezone)` -> APP_TZ = "Europe/Amsterdam"
-```text
+-README.md, app.py, docker-compose.yml -> Configure Environment Variables**
+
+ ```text
 app.py
 docker-compose.yml
 ```
-   - Updated - `tz = ZoneInfo("Europe/Amsterdam")` to: `tz = ZoneInfo(os.getenv("APP_TZ", "Europe/Amsterdam"))` in: `app.py`
-   - Added   - `APP_TZ = "Europe/Amsterdam"` in: `docker-compose.yml`
+   - Updated - `app.py` - `tz = ZoneInfo("Europe/Amsterdam")` : `tz = ZoneInfo(os.getenv("APP_TZ", "Europe/Amsterdam"))`
+   - Updated - `docker-compose.yml` - `Added APP_TZ to environment:` : `APP_TZ = "Europe/Amsterdam"`
 ---
 **Updated: README.md -> `Quick Start` -> Prepare Certificates and Secrets**
 
