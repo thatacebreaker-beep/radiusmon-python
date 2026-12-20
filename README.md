@@ -5,9 +5,10 @@ A lightweight, containerized synthetic monitoring dashboard and HTTP health-chec
 ---
 ## Updates
 
-**Updated: `README.md, app.py, docker-compose.yml` -> `APP_TZ (App HTML Timezone)` -> Configure Environment Variables**
+**Updated: `README.md, app.py, docker-compose.yml` -> Configure Environment Variables**
 **Updated: `README.md` -> `Quick Start` -> Prepare Certificates and Secrets**
 
+  `APP_TZ (App HTML Timezone)` -> APP_TZ = "Europe/Amsterdam"
   Fixed docker-deamon access to mapped local config files: `certs/client.key` & `certs/radius_secret.txt` in Lock down sensitive files instruction
 ```text
 Permission 0600 - (RW:root) changed to 0644 - (RW:root, R:group, R:other) 
