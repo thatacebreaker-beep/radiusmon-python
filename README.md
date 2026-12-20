@@ -29,13 +29,10 @@ APP_TZ = "Europe/Amsterdam"
 
 - Undated Prepare Certificates and Secrets - Lock down sensitive files instruction  | mounted secret security | chmod
 
-`Read access on files: certs/client.pem & certs/radius_secret.txt is required. The docker-deamon does not run as root, and has no access to Root only accessible files. chmod: 0600:(RW:root), 0644:(RW:root,R:group,R:other)`
+`Read access on files: certs/client.pem & certs/radius_secret.txt is required. The docker-deamon does not run as root, and has no access to Root only accessible files, 0644:(RW:root,R:group,R:other) is needed`
 ```bash
 chmod 644 certs/*
-#chmod 600 certs/client.key certs/radius_secret.txt
-#chmod 644 certs/ca_chain.pem certs/client.pem
 ```
-
 Updated files:
    - README.md
 ---
