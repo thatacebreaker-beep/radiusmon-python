@@ -19,8 +19,9 @@ line (175):
 tz = ZoneInfo(os.getenv("APP_TZ", "Europe/Amsterdam"))
 ```
 - Updated code - `docker-compose.yml`
-```text
-line (43): added -> APP_TZ = "Europe/Amsterdam"
+```ini
+line (43):
+APP_TZ = "Europe/Amsterdam"
 ```
 ---
 **Updated Quick Start**
