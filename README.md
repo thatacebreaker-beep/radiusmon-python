@@ -29,7 +29,8 @@ APP_TZ = "Europe/Amsterdam"
 
 - Updated Prepare Certificates and Secrets - Lock down sensitive files instruction  | mounted secret file permissions
   - Read access on files: certs/client.pem & certs/radius_secret.txt is required. `fixed inaccessible mounted secrets (Root only) to allow docker-deamon access.`
-  - chmod 0600 -> chmod 0644
+  - Updated chmod command.
+
 Updated files:
    - README.md
 ---
