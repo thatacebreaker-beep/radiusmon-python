@@ -5,7 +5,7 @@ A lightweight, containerized synthetic monitoring dashboard and HTTP health-chec
 ---
 ## Updates
 
-**Updated 20-12-2026**
+**Updated Timezone support**
 - App HTML Timezone variable added - APP_TZ (App HTML Timezone)
    - `APP_TZ = "Europe/Amsterdam"`
 - Files:
