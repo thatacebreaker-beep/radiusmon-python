@@ -11,7 +11,6 @@ A lightweight, containerized synthetic monitoring dashboard and HTTP health-chec
 - Files:
    - app.py
    - docker-compose.yml
-   - README.md
      
 - Updated code - `app.py`
 ```text
@@ -27,7 +26,6 @@ line (43): added -> APP_TZ = "Europe/Amsterdam"
   - Updated chmod Permission 0600 - (RW:root) changed to 0644 - (RW:root, R:group, R:other) on mounted secrets (neede for docker-deamon access)
 - Files:
    - README.md
-
 - Removed info - `chmod 600 certs/client.key certs/radius_secret.txt`
 - Updated info - `chmod 644 certs/ca_chain.pem certs/client.pem` to: `chmod 644 certs/*`
 ---
