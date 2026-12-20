@@ -9,7 +9,7 @@ A lightweight, containerized synthetic monitoring dashboard and HTTP health-chec
 App HTML Timezone variable added - APP_TZ (App HTML Timezone)
   - `APP_TZ = "Europe/Amsterdam"`
 
-Files:
+Updated files:
   - app.py
   - docker-compose.yml
      
@@ -27,10 +27,12 @@ APP_TZ = "Europe/Amsterdam"
 - Configure Environment Variables - Variable | Default | Description
   - Updated info - `APP_TZ` | `Europe/Amsterdam` | App HTML Timezone (TZ Indentifier)
 - Prepare Certificates and Secrets - Lock down sensitive files instruction
-  - Updated chmod Permission 0600 - (RW:root) changed to 0644 - (RW:root, R:group, R:other) on mounted secrets (neede for docker-deamon access)
+
+Updated chmod Permission 0600 - (RW:root) changed to 0644 - (RW:root, R:group, R:other) on mounted secrets (neede for docker-deamon access)
   - Removed info - `chmod 600 certs/client.key certs/radius_secret.txt`
   - Updated info - `chmod 644 certs/ca_chain.pem certs/client.pem` to: `chmod 644 certs/*`
-- Files:
+
+Updated files:
    - README.md
 ---
 ## Features
