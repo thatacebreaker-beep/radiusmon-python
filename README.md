@@ -5,6 +5,7 @@ A lightweight, containerized synthetic monitoring dashboard and HTTP health-chec
 ---
 ## Updates
 
+**Updated: `README.md, app.py, docker-compose.yml` -> `APP_TZ (App HTML Timezone)` -> Configure Environment Variables**
 **Updated: `README.md` -> `Quick Start` -> Prepare Certificates and Secrets**
 
   Fixed docker-deamon access to mapped local config files: `certs/client.key` & `certs/radius_secret.txt` in Lock down sensitive files instruction
@@ -104,6 +105,7 @@ Update the `environment` and `ports` sections in `docker-compose.yml` to match y
 
 | Variable | Default | Description |
 | :--- | :--- | :--- |
+| `APP_TZ` | `Europe/Amsterdam` | App HTML Timezone |
 | `RADIUS_IP` | `192.168.0.1` | Target RADIUS server IP address (or hostnames, requires working DNS, compose added dns servers) |
 | `RADIUS_PORT` | `1812` | Target RADIUS authentication port (UDP) |
 | `TIMEOUT` | `5` | Maximum timeout (in seconds) for `eapol_test` |
