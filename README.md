@@ -6,28 +6,24 @@ A lightweight, containerized synthetic monitoring dashboard and HTTP health-chec
 ## Updates
 
 **Updated**
-- App HTML Timezone varable added - APP_TZ = "Europe/Amsterdam"
-   - `APP_TZ (App HTML Timezone)`
+- App HTML Timezone varable added - APP_TZ (App HTML Timezone)
+   - `APP_TZ = "Europe/Amsterdam"`
 - Files:
    - README.md  -> `Configure Environment Variables`
    - app.py
    - docker-compose.yml
 
- ```text
-app.py
-docker-compose.yml
-```
-   - Updated - `app.py` - `tz = ZoneInfo("Europe/Amsterdam")` : `tz = ZoneInfo(os.getenv("APP_TZ", "Europe/Amsterdam"))`
-   - Updated - `docker-compose.yml` - `Added APP_TZ to environment:` : `APP_TZ = "Europe/Amsterdam"`
+- Updated - `app.py` - `tz = ZoneInfo("Europe/Amsterdam")` : `tz = ZoneInfo(os.getenv("APP_TZ", "Europe/Amsterdam"))`
+- Updated - `docker-compose.yml` - `Added APP_TZ to environment:` : `APP_TZ = "Europe/Amsterdam"`
 ---
-**Updated: README.md -> `Quick Start` -> Prepare Certificates and Secrets**
+**Updated**
+- Quick Start - Prepare Certificates and Secrets - Lock down sensitive files instruction
+  - Permission 0600 - (RW:root) changed to 0644 - (RW:root, R:group, R:other)
+- Files:
+   - README.md
 
-  - Fixed docker-deamon access to mapped local config files: `certs/client.key` & `certs/radius_secret.txt` in Lock down sensitive files instruction
-```text
-Permission 0600 - (RW:root) changed to 0644 - (RW:root, R:group, R:other) 
-```
-   - Removed - `chmod 600 certs/client.key certs/radius_secret.txt`
-   - Updated - `chmod 644 certs/ca_chain.pem certs/client.pem` to: `chmod 644 certs/*`
+- Removed - `chmod 600 certs/client.key certs/radius_secret.txt`
+- Updated - `chmod 644 certs/ca_chain.pem certs/client.pem` to: `chmod 644 certs/*`
 ---
 ## Features
 
