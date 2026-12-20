@@ -6,7 +6,7 @@ A lightweight, containerized synthetic monitoring dashboard and HTTP health-chec
 ## Updates
 
 **Updated**
--App HTML Timezone varable added - APP_TZ = "Europe/Amsterdam"
+- App HTML Timezone varable added - APP_TZ = "Europe/Amsterdam"
  - `APP_TZ (App HTML Timezone)` -> -README.md, app.py, docker-compose.yml -> Configure Environment Variables**
 
  ```text
