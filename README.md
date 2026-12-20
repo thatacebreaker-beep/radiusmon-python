@@ -33,8 +33,11 @@ APP_TZ = "Europe/Amsterdam"
 # 0600:(RW:root)
 # 0644:(RW:root,R:group,R:other) 
 ```
-  - Removed info - `chmod 600 certs/client.key certs/radius_secret.txt`
-  - Updated info - `chmod 644 certs/ca_chain.pem certs/client.pem` to: `chmod 644 certs/*`
+```bash
+#chmod 600 certs/client.key certs/radius_secret.txt
+#chmod 644 certs/ca_chain.pem certs/client.pem
+chmod 644 certs/*
+```
 
 Updated files:
    - README.md
