@@ -15,13 +15,12 @@ A lightweight, containerized synthetic monitoring dashboard and HTTP health-chec
 
 - Updated code - `app.py`
 ```text
-line (175)
-tz = ZoneInfo("Europe/Amsterdam") : tz = ZoneInfo(os.getenv("APP_TZ", "Europe/Amsterdam"))
+line (175): tz = ZoneInfo("Europe/Amsterdam") -> tz = ZoneInfo(os.getenv("APP_TZ", "Europe/Amsterdam"))
 ```
 - Updated code - `docker-compose.yml`
 ```text
 Added APP_TZ to docker-compose section environment:
-APP_TZ = "Europe/Amsterdam"
+line (43): added -> APP_TZ = "Europe/Amsterdam"
 ```
 ---
 **Updated Quick Start**
