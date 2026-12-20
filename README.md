@@ -108,7 +108,7 @@ Update the `environment` and `ports` sections in `docker-compose.yml` to match y
 
 | Variable | Default | Description |
 | :--- | :--- | :--- |
-| `APP_TZ` | `Europe/Amsterdam` | App HTML Timezone |
+| `APP_TZ` | `Europe/Amsterdam` | App HTML Timezone (TZ Indentifier)|
 | `RADIUS_IP` | `192.168.0.1` | Target RADIUS server IP address (or hostnames, requires working DNS, compose added dns servers) |
 | `RADIUS_PORT` | `1812` | Target RADIUS authentication port (UDP) |
 | `TIMEOUT` | `5` | Maximum timeout (in seconds) for `eapol_test` |
