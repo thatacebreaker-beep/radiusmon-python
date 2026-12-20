@@ -23,14 +23,13 @@ line (43): added -> APP_TZ = "Europe/Amsterdam"
 ---
 **Updated Quick Start**
 - Configure Environment Variables - Variable | Default | Description
-  - variable Added `APP_TZ` | `Europe/Amsterdam` | App HTML Timezone (TZ Indentifier)
+  - Updated info - `APP_TZ` | `Europe/Amsterdam` | App HTML Timezone (TZ Indentifier)
 - Prepare Certificates and Secrets - Lock down sensitive files instruction
   - Updated chmod Permission 0600 - (RW:root) changed to 0644 - (RW:root, R:group, R:other) on mounted secrets (neede for docker-deamon access)
+  - Removed info - `chmod 600 certs/client.key certs/radius_secret.txt`
+  - Updated info - `chmod 644 certs/ca_chain.pem certs/client.pem` to: `chmod 644 certs/*`
 - Files:
    - README.md
-
-- Removed info - `chmod 600 certs/client.key certs/radius_secret.txt`
-- Updated info - `chmod 644 certs/ca_chain.pem certs/client.pem` to: `chmod 644 certs/*`
 ---
 ## Features
 
